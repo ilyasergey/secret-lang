@@ -16,4 +16,5 @@
 
 import Ssreflect.Lang
 
-
+-- Making sure everything works
+theorem foo (x : Nat) : x = x := by sdone
